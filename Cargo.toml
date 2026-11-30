@@ -61,7 +61,7 @@ regex = "1"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 tempfile = "3"
-notify = "8.2"
+notify = "9.0"
 # .gitignore parsing for the project tree and the quick-open index. Already in
 # the lockfile through gpui-component; only the direct edge is new.
 ignore = "0.4"
@@ -75,7 +75,7 @@ tree-sitter-asm = { version = "0.24", optional = true }
 tree-sitter-containerfile = { version = "0.9", optional = true }
 tree-sitter-dart = { version = "0.3", optional = true }
 tree-sitter-elm = { version = "5.9", optional = true }
-tree-sitter-erlang = { version = "0.21", optional = true }
+tree-sitter-erlang = { version = "0.22", optional = true }
 tree-sitter-fish = { version = "3.6", optional = true }
 tree-sitter-gleam = { version = "1", optional = true }
 tree-sitter-ini = { version = "1.4", optional = true }
